@@ -1,0 +1,51 @@
+.contact{
+  
+  min-height: 100vh;
+  background: #f5f6fa;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+}
+.container2{
+width: 950px;
+  max-width: 100%;
+  min-height: 550px;
+
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+.contact-h{
+    color: rgb(45, 18, 102);
+    font-weight: bold;
+    font-size: 35px;
+    display: flex;
+   
+    justify-content: center;
+}
+.contact-content{
+     padding: 60px 45px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+ 
+}
+.name-contact{
+    margin-bottom: 15px;
+    height: 35px;
+    border-radius: 4px;
+    border: 1px solid black;
+}
+.text-contact{
+    height: 65px;
+    border-radius: 5px;
+}

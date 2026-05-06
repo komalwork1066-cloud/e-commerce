@@ -1,0 +1,47 @@
+
+
+.sidebar {
+  width: 220px;
+  padding: 20px;
+  background-color: #b9b5b5;
+  border-right: 1px solid #ddd;
+  height: 100vh;
+}
+
+.category-title {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.category-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.link {
+  margin-bottom: 12px;
+  background-color: grey;
+  height: 35px;
+  border-radius: 6px;
+ 
+}
+
+.link:hover{
+  background-color: rgb(191, 194, 158);
+}
+
+.link a {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.link a:hover {
+  color: #007bff;
+}
